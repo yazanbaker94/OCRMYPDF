@@ -13,7 +13,7 @@ A simple desktop app that converts scanned/image PDFs to searchable text PDFs.
 
 ## Download
 
-📥 **[Download PDF_OCR_Converter.exe](https://github.com/AbuFares/ocrmypdf/releases/latest/download/PDF_OCR_Converter.exe)**
+📥 **[Download PDF_OCR_Converter.exe](https://github.com/yazanbaker94/OCRMYPDF/releases/latest/download/PDF_OCR_Converter.exe)**
 
 > **Note:** Requires [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki) to be installed. The app will prompt you if Tesseract is not detected.
 
